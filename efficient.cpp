@@ -121,17 +121,37 @@ vector<string> efficient(const vector<string> &s){
     }
 
     if (s[0].length() == 1){
-        // todo
+        // todo, create helper function
     }
 
 
   // make split, assumes first string is shorter
     int mid = s[0].length() / 2;
-  //
-    vector<string> ans ['0','1'];
-    int cost = 0;
-    // fix later
-    return vector<string>{to_string(cost)};
+    string x1 = s[0].substr(0,mid);
+    string x2 = s[0].substr(mid,mid);
+
+    // TODO: write code to find split for Y
+
+    //find results for left and right
+    vector<string> left_result = efficient(
+        vector<string>{
+            x1, y1
+        }
+    );
+    vector<string> right_result = efficient(
+        vector<string>{
+            x2,y2
+        }
+    );
+
+
+    return vector<string>{
+        left_result[0] + right_result[0], 
+        left_result[1] + right_result[1], 
+        to_string(
+            stoi(left_result[2]) + stoi(right_result[2])
+        )
+    };
 }
 
 vector<string> dq() {

@@ -100,11 +100,42 @@ int write_file(const string &path, const vector<string> ans) {
 
 // Solution:
 vector<string> efficient(const vector<string> &s){
+    // 4 base cases: no s, s[0] empty, s[1] empty, len s[0] == 1
     if (s.empty()) {
     return vector<string>();
   }
-  
-    return vector<string>();
+    if (s[0].empty()){
+        return vector<string>{
+            string(s[1].length(), '_'),
+            s[1], 
+            to_string(DELTA * s[1].length())
+        };
+    }
+
+    if (s[1].empty()){
+        return vector<string>{
+            s[0],
+            string(s[0].length(), '_'), 
+            to_string(DELTA * s[0].length())
+        };
+    }
+
+    if (s[0].length() == 1){
+        // todo
+    }
+
+
+  // make split, assumes first string is shorter
+    int mid = s[0].length() / 2;
+  //
+    vector<string> ans ['0','1'];
+    int cost = 0;
+    // fix later
+    return vector<string>{to_string(cost)};
+}
+
+vector<string> dq() {
+
 }
 
 long getTotalMemory() {

@@ -267,5 +267,5 @@ int main(int argc, char *argv[]) {
       ans[2], ans[1], ans[0], to_string(totaltime), to_string(totalmemory),
   };
   int w = write_file(argv[2], print);
-  return 0;
+  return w;
 }

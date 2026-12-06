@@ -2,9 +2,16 @@
 
 This is the final project for Evan Inrig and Jason Press (and more group members in the future) for CSCI 570: Analysis of Algorithms. This project is making a sequence alignment algorithm. 
 
+## Context
+ - DNA strand full of bases
+ - Define matching as an alignment with no crossing pairs
+ - similarity between strings is the minimum cost of an alignment between X and Y
+
 ## Structure
 
 All materials given are located in `materials/`, including the project description and testing files.
+
+The results from the runs are stored in `results/`. It should be self explanatory where each run of `materials/Datapoints` by what file is stored where.
 
 Because we're only allowed to submit `basic.cpp` and `efficient.cpp`, the code from all auxiliary files gets copied over into both `basic.cpp` and `efficient.cpp`. However, keeping versions sucks, so it's easier to have the auxiliary files serve as the "master copy" and `C-c C-v` the code from them into the tops of the submission files.
 
@@ -20,12 +27,6 @@ cat basic_algo.cpp >> basic.cpp
 
 but that sounds like a lot of work.
 
-## Context
- - DNA strand full of bases
- - Define matching as an alignment with no crossing pairs
-
- - similarity between strings is the minimum cost of an alignment between X and Y
-
 ## basic.cpp
 
 This is the basic DP solution for string alignment. It uses a top down pass, a bottom up pass, and not linear space. It's all in one massive file.
@@ -36,7 +37,9 @@ This is an implementation of [Hirschberg's Algorithm](https://every-algorithm.gi
 
 ## The Shell Files
 
-`basic.sh` and `efficient.sh` are both for submission. The rest of the bash files I asked Chat to make to automate running things.
+`basic.sh` and `efficient.sh` are both for submission. The rest of the bash files I asked Chat to make to automate running things, because Bash becomes unbearable very quickly. One day, I will learn Bash, but today is not that day.
+
+The other bash files are for helpful things. For example, `test.sh` verifies the output scores of all scores `materials/Datapoints` by comparing the scores from both `basic.cpp` and `efficient.cpp`. 
 
 ## Python
 
@@ -44,6 +47,7 @@ This is an implementation of [Hirschberg's Algorithm](https://every-algorithm.gi
 
 # TO DO
 
-- `efficient.cpp`
+- `efficient.cpp` (done)
 - The plots for both basic and efficient to do the paper/summary
+- The paper/summary
 
